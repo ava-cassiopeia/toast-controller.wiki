@@ -32,6 +32,37 @@ Example:
 ToastController.closeToast("hello.world");
 ```
 
+### success(text: String): Toast
+
+Quick alias to open a "success" type Toast. This toast has a green color (configurable in the SASS), and the "done" Material Icon. 
+
+Example:
+
+```
+ToastController.success("Hello, World!");
+```
+
+### error(text: String): Toast
+
+Quick alias to open an "error" type Toast. This toast has a red color (configurable in the SASS), and the "error" Material Icon. 
+
+Example:
+
+```
+ToastController.error("Hello, World!");
+```
+
+### warn(text: String): Toast
+
+Quick alias to open a "warning" type Toast. This toast has a yellow color (configurable in the SASS), and the "warning" Material Icon. 
+
+
+Example:
+
+```
+ToastController.warn("Hello, World!");
+```
+
 ## Configuration
 
 ### ToastController.iconBase
