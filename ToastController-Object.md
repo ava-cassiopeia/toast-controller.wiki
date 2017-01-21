@@ -10,7 +10,7 @@ Creates and opens a new Toast based on the set parameters, and returns an instan
  - [`text`| String]: text to display inside the Toast
  - [`icon`| String]: (optional) name of icon to add to Toast; by default uses [Google Material Icons](https://material.io/icons/). Requires you to import the Material Icons font
  - [`delay`| Integer]: (optional) amount of time, in whole milliseconds, for the Toast to stay on the screen before it closes itself
- - [`priority` | ToastPriority]: (optional) priority level of the Toast; there are two possible options: `ToastPriority.HIGH` and `ToastPriority.LOW`
+ - [`priority` | ToastPriority]: (optional) priority level of the Toast; there are two possible options: `ToastPriority.HIGH` or `ToastPriority.LOW`
 
 Example:
 
