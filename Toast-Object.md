@@ -1,4 +1,4 @@
-The Toast object represents an instance of a Toast object, which you can get by calling `ToastController.openToast()`. 
+The Toast object represents an instance of a Toast, which you can get by calling `ToastController.openToast()`. 
 
 ## Methods
 
