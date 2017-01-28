@@ -1,5 +1,7 @@
 If you decide to integrate the CSS for the ToastController into your app/build using the provided SASS file, there are a few (optional) variables you can set to configure how Toasts appear, which are documented below.
 
+These variables are also available in the LESS version of the stylesheet to override (with a `@` instead of a `$` declaring it, of course), unless otherwise noted below.
+
 ### `$toast_offset_left`
 
 **Type:** Distance Unit<br />
@@ -41,3 +43,5 @@ Controls the size of the font in a Toast when below the mobile cutoff size.
 **Default:** `true`
 
 If false, there will be no change to how the Toast looks on mobile. 
+
+*Note:* Not available in the LESS stylesheet.
